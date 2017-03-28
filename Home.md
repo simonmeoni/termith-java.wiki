@@ -1,2 +1,1 @@
-ce wiki contient les informations néccéssaire pour l'installation, l'utilisation de l'application termith en tant qu'utilisateur.
-Aussi, une description globale de l'architecture du code est présente sur ce wiki.
+ce wiki contient les informations néccéssaire pour l'installation et l'utilisation de l'application termith.
