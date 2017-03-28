@@ -1,5 +1,5 @@
 # Objectif
-Termith est une application écrit en java qui constitué de deux chaînes de traitements :  
+Termith est une application écrit en java qui est constitué de deux chaînes de traitements :  
 
 ## chaîne d'extraction terminologique
 le but est d'extraire la terminologie d'un corpus au format tei/xml et de reporter l'ensemble de ces résultats en enrichissant les fichiers en entrée. l'enrichissement consiste à annoter les fichiers d'entrée au format tei/standOff.
