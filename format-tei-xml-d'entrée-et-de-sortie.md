@@ -186,7 +186,7 @@ De plus, Le corpus d'apprentissage doit être annoté manuellement : la balise s
 L'attribut `ana` peut prendre 4 valeurs différentes : `DM0`,`DM1`,`DM3`,`DM4`. La signification de ces valeurs est décrit dans la section suivante.
 
 Enfin, L'ensemble des termes du corpus d'apprentissage et d'évaluation non-annoté doivent contenir l'attribut `ana` ayant pour valeur `noDM`  
-### annotation standoff
+### annotation des occurrences des candidats termes dans les balises standOff
 
 - `DM0`: Occurrence du candidat terme rejetée dès le niveau syntaxique
 - `DM1`: Occurrence du candidat terme validée seulement au niveau syntaxique
