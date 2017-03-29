@@ -4,7 +4,7 @@ les corpus d'entrée des deux chaînes de traitements doivent être au format te
 
 Les deux chaînes de traitements effectue l'ensemble de leur opérations sur le full-text et non sur les méta-données d'un fichier tei : l'éléments text des fichiers doivent donc contenir du texte structuré. Dans le cas contraire, les fichiers seront simplement ignorés.
 
-Il est fortement conseillé de valider ces fichiers avec à l'aide de ce schéma relax-ng : url.
+Il est fortement conseillé de valider ces fichiers à l'aide du schéma relax-ng suivant : url.
 
 ### pré-requis supplémentaire pour la désambiguisation
 
