@@ -1,1 +1,1 @@
-ce wiki contient les informations néccéssaire pour l'installation et l'utilisation de l'application termith.
+ce wiki contient les informations nécessaires pour l'installation et l'utilisation de l'application termith.
