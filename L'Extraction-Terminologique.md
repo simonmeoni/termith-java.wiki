@@ -1,0 +1,1 @@
+# Comment exécuter l'extraction terminologique ?
