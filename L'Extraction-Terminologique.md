@@ -2,12 +2,12 @@ L'extraction terminologique prend en entrée un corpus tei/xml. Cette procédure
 
 L'analyse morpho-syntaxique et terminologique ainsi que la tokenisation est ensuite exporter au format tei/standOff.
  
-# Comment exécuter l'extraction terminologique ?
+# Comment Exécuter l'Extraction Terminologique ?
 
 
-## les Options de l'interface de la ligne de commande
-- i
-- o
-- l
-- d
-- tt
+## Les Options de l'Interface de la Ligne de Commande
+- `-i`:
+- `-o`:
+- `-l`:
+- `-d`:
+- `-tt`:
