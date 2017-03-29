@@ -188,11 +188,15 @@ L'attribut `ana` peut prendre 4 valeurs différentes : `DM0`,`DM1`,`DM3`,`DM4`. 
 Enfin, L'ensemble des termes du corpus d'apprentissage et d'évaluation non-annoté doivent contenir l'attribut `ana` ayant pour valeur `noDM`  
 ### annotation standoff
 
-- `DM0`:
-- `DM1`:
-- `DM2`:
-- `DM4`:
+- `DM0`: Occurrence du candidat terme rejetée dès le niveau syntaxique
+- `DM1`: Occurrence du candidat terme validée seulement au niveau syntaxique
+- `DM2`: Occurrence du candidat terme validée au niveau scientifique et syntaxique
+- `DM4`:Occurrence du candidat terme validée sur tous les niveaux d'annotation. Elle est validée au niveau terminologique
+- `noDM`: l'occurrence n'est pas annoté manuellement
 
+- `DAOff`: l’occurrence n'est pas considéré comme une occurrence de terme par la désambiguïsation automatique
+- `DAOn`: l’occurrence est considéré comme une occurrence de terme par la désambiguïsation automatique
+- `noDA`: l'occurrence n'a pas été annoté par la désambiguïsation automatique
 ## format d'entrée / sortie des chaînes de traitements
 
 |                               | entrée       | sortie                                      |
