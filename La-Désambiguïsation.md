@@ -1,4 +1,5 @@
-La désambiguïsation
+La désambiguïsation est une chaîne de traitements qui désambiguïse automatiquement les candidats termes extrait par l'extraction terminologique.
+
 
 # Comment exécuter la désambiguïsation ?
 
