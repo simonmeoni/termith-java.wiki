@@ -10,10 +10,7 @@ Les contextes d'un même candidat terme permettent ensuite de constituer une lis
 
 La seconde étape consiste à désambiguïser les termes commun qu'il y a entre le corpus d'apprentissage et d'évaluation.
 Dans un premier temps et pour un fichier donné, on extrait les contextes des occurrences des candidats termes communs. 
-Pour un contexte donné du fichier ainsi extrait, 
-
- 
-
+Pour un contexte d'une occurrence de candidats termes donné d'un fichier, on fait la somme des spécificités des lemma/pos commun entre le profils de spécificité et le contexte pour chacun des profils de spécificité (terminologique et non-terminologique). Une occurrence de candidat termes est terminologique si la somme du profil de spécificité terminologique est supérieur au profils de spécificité non-terminologique. Dans le cas contraire, l’occurrence de candidats termes n'est pas terminologique.
 
 # Comment exécuter la désambiguïsation ?
 
