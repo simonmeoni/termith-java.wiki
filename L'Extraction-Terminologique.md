@@ -3,7 +3,8 @@ L'extraction terminologique prend en entrée un corpus tei/xml. Cette procédure
 L'analyse morphosyntaxique et terminologique ainsi que la tokenisation est ensuite exporter au format tei/standOff.
 # Workflow de la chaîne de traitements
 
- 
+![schéma de la chaîne de traitements](termith.png)
+
 # Comment Exécuter l'Extraction Terminologique ?
 ## Exemple d’exécution
 ```java
@@ -14,5 +15,3 @@ java -jar termITH-all-v0.7-SNAPSHOT.jar -i /chemin/vers/le/corpus -o /chemin/ver
 - `-o` **chemin/vers/le/résultat/de/la/chaîne** (*option obligatoire*): chemin vers le résultat de la chaîne
 - `-l` **langage** (*option obligatoire*): cette option permet de choisir la langue du corpus. Les langues disponibles sont le français (*fr*) ou l'anglais (*en*).
 - `-tt` **chemin/vers/treetagger** (*option obligatoire*): chemin vers l'installation de treetagger
-
-
