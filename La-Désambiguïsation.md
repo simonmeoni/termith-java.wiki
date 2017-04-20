@@ -36,12 +36,3 @@ java -cp /termITH-all-v0.7-SNAPSHOT.jar org.atilf.cli.disambiguation.Disambiguat
 -e chemin/vers/le/corpus/d'évaluation \ 
 -o chemin/vers/le/résultat/de/la/chaîne
  ```
-# Evaluer les résultats de la chaîne de traitements
-
-```
-java -cp /termITH-all-v0.7-SNAPSHOT.jar org.atilf.cli.disambiguation.DisambiguationScoreCLI \
--le chemin/vers/le/corpus/d'apprentissage \ 
--e chemin/vers/le/corpus/d'évaluation \ 
--o chemin/vers/le/résultat/de/la/chaîne \ 
--s chemin/pour/les/données/d'évaluation/de/la/désambiguïsation
- ``
