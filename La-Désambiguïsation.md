@@ -1,12 +1,23 @@
-La désambiguïsation est une chaîne de traitements qui désambiguïse automatiquement les occurences de candidats termes présents dans les fichiers au format standOff/tei d'un corpus.
-La première étape est une phase d'apprentissage consistant à construire si possible deux profils de spécificités pour chaque candidat terme du corpus : 
-1. l'un des profils correspond au cas où les occurrences des candidats termes sont considéré comme terminologique par l'annotateur (en standOff les occurrences de candidats termes dans les `span` de l'élément `standOff` ont un attribut `ana` qui a une valeur égale à `DM4` ) 
 
-2. l'un des profils correspond au cas où les occurrences des candidats termes sont considéré comme non-terminologique par l'annotateur (en standOff les occurrences de candidats termes dans les `span` de l'élément `standOff` ont un attribut `ana` qui a une valeur égale à `DM0 DM1 DM3` )
+La désambiguïsation est une chaîne de traitements qui désambiguïse automatiquement les occurrences de candidats termes présents dans les fichiers au format standOff/tei d'un corpus.
+#Comment fonctionne la désambiguïsation ?
+## la phase d'apprentissage
+La première étape est une phase d'apprentissage consistant à construire si possible deux profils pour chaque candidat terme du corpus : 
+1. l'un des profils correspond au cas où les occurrences des candidats termes sont considérés comme terminologique par l'annotateur (en standOff les occurrences de candidats termes dans les `span` de l'élément `standOff` ont un attribut `ana` qui a une valeur égale à `DM4` ) 
 
-Un profil de spécificité est construit à partir des contextes autour des occurrences d'un candidat terme présent dans le corpus. La spécificité est un score qui représente l'emploie d'un mot d'un paragraphe par rapport au corpus constitué en partie de ce paragraphe. 
+2. l'un des profils correspond au cas où les occurrences des candidats termes sont considéré comme non-terminologique par l'annotateur (en standOff les occurrences de candidats termes dans les `span` de l'élément `standOff` ont un attribut `ana` qui a une valeur égale à `DM0 DM1 DM3` ).
 
-Les contextes d'un même candidat terme permettent ensuite de constituer une liste des pairs lemma/pos avec leur occurrences. Les occurrences permettent ensuite de calculer les spécificité des pairs lemma/pos pour ce candidat terme et ainsi de constituer le profil de spécificité d'un terme.
+Un profil étant l'ensemble des pairs lemma/pos présent autour des occurrences d'un terme délimités par les balises `p`,`head`,`ab`,`q` et `cit`.
+
+exemple: 
+si la pair `chat NOM` est une occurence du terme `chat`. Alors les pairs `le DET` et `dormir VER:pres` feront parti du profil du terme `chat`.
+```xml
+<p><w xml:id="t1">le DET</w> <w xml:id="t2">chat NOM</w> <w xml:id="t3">dormir VER:pres</w></p>
+```
+Les paragraphes d'un même terme permettent ensuite de constituer une liste des pairs lemma/pos avec leur occurrences. Les occurrences permettent ensuite de calculer les spécificité des pairs lemma/pos pour ce candidat terme et ainsi de constituer le profil de spécificité d'un terme.
+Un profil de spécificité est construit à partir des contextes autour des occurrences d'un candidat terme présent dans le corpus. La spécificité est un score qui représente l'exclusivité de l'emploie d'un mot dans un sous-corpus par rapport au corpus global. 
+
+## la phase d'évaluation
 
 La seconde étape consiste à désambiguïser les termes commun qu'il y a entre le corpus d'apprentissage et d'évaluation.
 Dans un premier temps et pour un fichier donné, on extrait les contextes des occurrences des candidats termes communs. 
