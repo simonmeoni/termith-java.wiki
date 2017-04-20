@@ -2,7 +2,7 @@
 
 les corpus d'entrée des deux chaînes de traitements doivent être au format tei/xml **valide**.
 
-Les deux chaînes de traitements effectuent l'ensemble de leur opérations sur le full-text et non sur les méta-données d'un fichier tei : l’élément `text|  des fichiers doivent donc contenir du texte structuré. Dans le cas contraire où certains fichiers du corpus ont des balises text vides, ils seront ignorés par les chaînes de traitements.
+Les deux chaînes de traitements effectuent l'ensemble de leur opérations sur le full-text et non sur les méta-données d'un fichier tei : l’élément `text` des fichiers doivent donc contenir du texte structuré. Dans le cas contraire où certains fichiers du corpus ont des balises text vides, ils seront ignorés par les chaînes de traitements.
 
 Il est fortement conseillé de valider l'ensemble des fichiers du corpus avant tout traitements. Le schéma du format xml/standOff/tei utilisé par termith est disponible à l'adresse suivante : <https://github.com/laurentromary/stdfSpec/blob/AnnArbor/testStandOffWithTBX/standOffWithTBX.rnc>.
 
