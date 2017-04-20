@@ -1,6 +1,8 @@
 
 La désambiguïsation est une chaîne de traitements qui désambiguïse automatiquement les occurrences de candidats termes présents dans les fichiers au format standOff/tei d'un corpus.
-#Comment fonctionne la désambiguïsation ?
+
+# Comment fonctionne la désambiguïsation ?
+
 ## la phase d'apprentissage
 La première étape est une phase d'apprentissage consistant à construire si possible deux profils pour chaque candidat terme du corpus : 
 1. l'un des profils correspond au cas où les occurrences des candidats termes sont considérés comme terminologique par l'annotateur (en standOff les occurrences de candidats termes dans les `span` de l'élément `standOff` ont un attribut `ana` qui a une valeur égale à `DM4` ) 
